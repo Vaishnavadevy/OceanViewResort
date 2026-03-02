@@ -113,10 +113,10 @@
 <div class="glass-box">
     <h2>Register</h2>
 
-    <form action="RegisterServlet" method="post">
+    <form action="register" method="post">
 
         <div class="input-group">
-            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="text" name="username" placeholder="Full Name" required>
         </div>
 
         <div class="input-group">
@@ -126,7 +126,8 @@
         <div class="input-group">
             <input type="password" name="password" placeholder="Password" required>
         </div>
-
+        
+         
         <button type="submit" class="btn">Create Account</button>
 
         <div class="link">

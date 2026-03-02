@@ -43,13 +43,13 @@
                             <li class="nav-item active"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
                             <li class="nav-item submenu dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item"><a class="nav-link" href="blog.jsp">Blog</a></li>
                                     <li class="nav-item"><a class="nav-link" href="blog-single.jsp">Blog Details</a></li>
-                                    
+                                    <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
                                     
                                 </ul>
                             </li> 
@@ -71,7 +71,7 @@
 					<div class="banner_content text-center">
 						<h6>Away from monotonous life</h6>
 						<h2>Relax Your Mind</h2>
-						<p>If you are looking at blank cassettes on the web, you may be very confused at the<br> difference in price. You may see some for as low as $.17 each.</p>
+						<p>If you are looking at ocean view resort on the web, you may be very confused at the<br> difference in price. You may see some for as low as $.15 each.</p>
 						<a href="#" class="btn theme_btn button_hover">Get Started</a>
 					</div>
 				</div>
@@ -110,17 +110,17 @@
                                             <div class="input-group">
                                                 <select class="wide">
                                                     <option data-display="Adult">Adult</option>
-                                                    <option value="1">Old</option>
-                                                    <option value="2">Younger</option>
-                                                    <option value="3">Potato</option>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">above</option>
                                                 </select>
                                             </div>
                                             <div class="input-group">
                                                 <select class="wide">
                                                     <option data-display="Child">Child</option>
-                                                    <option value="1">Child</option>
-                                                    <option value="2">Baby</option>
-                                                    <option value="3">Child</option>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">above</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -130,9 +130,10 @@
                                             <div class="input-group">
                                                 <select class="wide">
                                                     <option data-display="Child">Number of Rooms</option>
-                                                    <option value="1">Room 01</option>
-                                                    <option value="2">Room 02</option>
-                                                    <option value="3">Room 03</option>
+                                                    <option value="1">Double Deluxe</option>
+                                                    <option value="2">Single Deluxe</option>
+                                                    <option value="3">Honeymoon Suit</option>
+                                                    <option value="3">Economy Double</option>
                                                 </select>
                                             </div>
                                             <a class="book_now_btn button_hover" href="#">Book Now</a>
@@ -151,7 +152,7 @@
         <section class="accomodation_area section_gap">
             <div class="container">
                 <div class="section_title text-center">
-                    <h2 class="title_color">Hotel Accomodation</h2>
+                    <h2 class="title_color">Resort Accomodation</h2>
                     <p>We all live in an age that belongs to the young at heart. Life that is becoming extremely fast, </p>
                 </div>
                 <div class="row mb_30">
@@ -172,7 +173,7 @@
                                 <a href="#" class="btn theme_btn button_hover">Book Now</a>
                             </div>
                             <a href="#"><h4 class="sec_h4">Single Deluxe Room</h4></a>
-                            <h5>$200<small>/night</small></h5>
+                            <h5>$150<small>/night</small></h5>
                         </div>
                     </div>
                     <div class="col-lg-3 col-sm-6">
@@ -182,7 +183,7 @@
                                 <a href="#" class="btn theme_btn button_hover">Book Now</a>
                             </div>
                             <a href="#"><h4 class="sec_h4">Honeymoon Suit</h4></a>
-                            <h5>$750<small>/night</small></h5>
+                            <h5>$550<small>/night</small></h5>
                         </div>
                     </div>
                     <div class="col-lg-3 col-sm-6">
@@ -213,37 +214,37 @@
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
                             <h4 class="sec_h4"><i class="lnr lnr-dinner"></i>Restaurant</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <p>Experience ocean-view dining with exquisite flavors crafted by our master chefs.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
-                            <h4 class="sec_h4"><i class="lnr lnr-bicycle"></i>Sports CLub</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <h4 class="sec_h4"><i class="lnr lnr-bicycle"></i>Sports Club</h4>
+                            <p>Enjoy exciting indoor and outdoor sports activities designed for fun and wellness.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
                             <h4 class="sec_h4"><i class="lnr lnr-shirt"></i>Swimming Pool</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <p>Dive into pure relaxation in our crystal-clear infinity pool overlooking the sea.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
                             <h4 class="sec_h4"><i class="lnr lnr-car"></i>Rent a Car</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <p>Explore Galle in comfort and style with our convenient and reliable car rental service.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
-                            <h4 class="sec_h4"><i class="lnr lnr-construction"></i>Gymnesium</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <h4 class="sec_h4"><i class="lnr lnr-construction"></i>Gym</h4>
+                            <p>Stay energized and fit with our fully equipped modern fitness center.</p>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6">
                         <div class="facilities_item">
                             <h4 class="sec_h4"><i class="lnr lnr-coffee-cup"></i>Bar</h4>
-                            <p>Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+                            <p>Unwind with premium cocktails and signature drinks in a luxurious beachfront ambiance.</p>
                         </div>
                     </div>
                 </div>
@@ -258,8 +259,8 @@
                     <div class="col-md-6 d_flex align-items-center">
                         <div class="about_content ">
                             <h2 class="title title_color">About Us <br>Our History<br>Mission & Vision</h2>
-                            <p>inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct standards especially in the workplace. That’s why it’s crucial that, as women, our behavior on the job is beyond reproach. inappropriate behavior is often laughed.</p>
-                            <a href="#" class="button_hover theme_btn_two">Request Custom Price</a>
+                            <p align="justify">Ocean View Resort is a premier beachside destination in Galle, offering luxurious comfort, warm hospitality, and breathtaking coastal views for an unforgettable stay.Established with a passion for redefining seaside elegance, the resort has grown into one of the most trusted and preferred holiday retreats in the region.Our mission is to deliver exceptional service, quality accommodation, and memorable experiences for every guest,while our vision is to become Sri Lanka’s leading beach resort, recognized for excellence, innovation, and outstanding guest satisfaction.</p>
+                            <a href="accomdation.jsp" class="button_hover theme_btn_two">Request Custom Price</a>
                         </div>
                     </div>
                     <div class="col-md-6">
@@ -275,14 +276,14 @@
             <div class="container">
                 <div class="section_title text-center">
                     <h2 class="title_color">Testimonial from our Clients</h2>
-                    <p>The French Revolution constituted for the conscience of the dominant aristocratic class a fall from </p>
+                    <p>Our clients Happy is very important</p>
                 </div>
                 <div class="testimonial_slider owl-carousel">
                     <div class="media testimonial_item">
                         <img class="rounded-circle" src="image/testtimonial-1.jpg" alt="">
                         <div class="media-body">
-                            <p>As conscious traveling Paupers we must always be concerned about our dear Mother Earth. If you think about it, you travel across her face, and She is the </p>
-                            <a href="#"><h4 class="sec_h4">Fanny Spencer</h4></a>
+                            <p>The rooms were spotless, the staff was incredibly friendly, and the ocean view was absolutely breathtaking. A perfect getaway! </p>
+                            <a href="#"><h4 class="sec_h4">Nadeesha Perera</h4></a>
                             <div class="star">
                                 <a href="#"><i class="fa fa-star"></i></a>
                                 <a href="#"><i class="fa fa-star"></i></a>
@@ -293,10 +294,10 @@
                         </div>
                     </div>    
                     <div class="media testimonial_item">
-                        <img class="rounded-circle" src="image/testtimonial-1.jpg" alt="">
+                        <img class="rounded-circle" src="image/testtimonial-2.jpg" alt="">
                         <div class="media-body">
-                            <p>As conscious traveling Paupers we must always be concerned about our dear Mother Earth. If you think about it, you travel across her face, and She is the </p>
-                            <a href="#"><h4 class="sec_h4">Fanny Spencer</h4></a>
+                            <p>Excellent service and smooth reservation process. The swimming pool and restaurant made our stay even more special</p>
+                            <a href="#"><h4 class="sec_h4">Michael Fernando</h4></a>
                             <div class="star">
                                 <a href="#"><i class="fa fa-star"></i></a>
                                 <a href="#"><i class="fa fa-star"></i></a>
@@ -309,8 +310,8 @@
                     <div class="media testimonial_item">
                         <img class="rounded-circle" src="image/testtimonial-1.jpg" alt="">
                         <div class="media-body">
-                            <p>As conscious traveling Paupers we must always be concerned about our dear Mother Earth. If you think about it, you travel across her face, and She is the </p>
-                            <a href="#"><h4 class="sec_h4">Fanny Spencer</h4></a>
+                            <p>I loved the peaceful atmosphere and professional hospitality. Truly one of the best beach resorts in Galle! </p>
+                            <a href="#"><h4 class="sec_h4">Ayesha Silva</h4></a>
                             <div class="star">
                                 <a href="#"><i class="fa fa-star"></i></a>
                                 <a href="#"><i class="fa fa-star"></i></a>
@@ -321,10 +322,10 @@
                         </div>
                     </div>    
                     <div class="media testimonial_item">
-                        <img class="rounded-circle" src="image/testtimonial-1.jpg" alt="">
+                        <img class="rounded-circle" src="image/testtimonial-2.jpg" alt="">
                         <div class="media-body">
-                            <p>As conscious traveling Paupers we must always be concerned about our dear Mother Earth. If you think about it, you travel across her face, and She is the </p>
-                            <a href="#"><h4 class="sec_h4">Fanny Spencer</h4></a>
+                            <p>From check-in to check-out, everything was well organized. Highly recommend Ocean View Resort for a relaxing vacation</p>
+                            <a href="#"><h4 class="sec_h4">Daniel Jayasinghe</h4></a>
                             <div class="star">
                                 <a href="#"><i class="fa fa-star"></i></a>
                                 <a href="#"><i class="fa fa-star"></i></a>
@@ -344,7 +345,7 @@
             <div class="container">
                 <div class="section_title text-center">
                     <h2 class="title_color">latest posts from blog</h2>
-                    <p>The French Revolution constituted for the conscience of the dominant aristocratic class a fall from </p>
+                    <p>The latest blogs for our resort </p>
                 </div>
                 <div class="row mb_30">
                     <div class="col-lg-4 col-md-6">
@@ -357,9 +358,9 @@
                                     <a href="#" class="button_hover tag_btn">Travel</a>
                                     <a href="#" class="button_hover tag_btn">Life Style</a>
                                 </div>
-                                <a href="#"><h4 class="sec_h4">Low Cost Advertising</h4></a>
-                                <p>Acres of Diamonds… you’ve read the famous story, or at least had it related to you. A farmer.</p>
-                                <h6 class="date title_color">31st January,2018</h6>
+                                <a href="#"><h4 class="sec_h4">Top 5 Beach Activities to Enjoy in Galle</h4></a>
+                                <p>Discover the most exciting water sports and relaxing seaside experiences near Ocean View Resort.</p>
+                                <h6 class="date title_color">1st December,2025</h6>
                             </div>	
                         </div>
                     </div>
@@ -373,9 +374,9 @@
                                     <a href="#" class="button_hover tag_btn">Travel</a>
                                     <a href="#" class="button_hover tag_btn">Life Style</a>
                                 </div>
-                                <a href="#"><h4 class="sec_h4">Creative Outdoor Ads</h4></a>
-                                <p>Self-doubt and fear interfere with our ability to achieve or set goals. Self-doubt and fear are</p>
-                                <h6 class="date title_color">31st January,2018</h6>
+                                <a href="#"><h4 class="sec_h4">A Taste of the Coast: Our Chef’s Special Seafood Menu</h4></a>
+                                <p>Explore the rich flavors of freshly prepared coastal cuisine at our ocean-view restaurant.</p>
+                                <h6 class="date title_color">21st January,2026</h6>
                             </div>	
                         </div>
                     </div>
@@ -389,9 +390,9 @@
                                     <a href="#" class="button_hover tag_btn">Travel</a>
                                     <a href="#" class="button_hover tag_btn">Life Style</a>
                                 </div>
-                                <a href="#"><h4 class="sec_h4">It S Classified How To Utilize Free</h4></a>
-                                <p>Why do you want to motivate yourself? Actually, just answering that question fully can </p>
-                                <h6 class="date title_color">31st January,2018</h6>
+                                <a href="#"><h4 class="sec_h4">Travel Tips for a Perfect Beach Vacation</h4></a>
+                                <p>Simple and practical tips to make your seaside holiday smooth, relaxing, and memorable.</p>
+                                <h6 class="date title_color">1st Feburary,2026</h6>
                             </div>	
                         </div>
                     </div>
@@ -406,8 +407,8 @@
                 <div class="row">
                     <div class="col-lg-3  col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">About Agency</h6>
-                            <p>The world has become so fast paced that people don’t want to stand by reading a page of information, they would much rather look at a presentation and understand the message. It has come to a point </p>
+                            <h6 class="footer_title">About Resort</h6>
+                            <p align="justify">Ocean View Resort is a luxury beachside retreat in Galle, offering elegant accommodation, world-class facilities, and warm hospitality for a truly relaxing and memorable coastal experience.</p>
                         </div>
                     </div>
                     <div class="col-lg-3 col-md-6 col-sm-6">
@@ -435,8 +436,8 @@
                     </div>							
                     <div class="col-lg-3 col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">Newsletter</h6>
-                            <p>For business professionals caught between high OEM price and mediocre print and graphic output, </p>		
+                            <h6 class="footer_title">Subscribe us </h6>
+                            <p> For more details subscribe us  </p>		
                             <div id="mc_embed_signup">
                                 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get" class="subscribe_form relative">
                                     <div class="input-group d-flex flex-row">

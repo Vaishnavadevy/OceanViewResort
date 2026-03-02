@@ -43,12 +43,13 @@
                             <li class="nav-item"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
                             <li class="nav-item submenu dropdown active">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item"><a class="nav-link" href="blog.jsp">Blog</a></li>
                                     <li class="nav-item"><a class="nav-link" href="blog-single.jsp">Blog Details</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
                                 </ul>
                             </li> 
                             <li class="nav-item"><a class="nav-link" href="contact.jsp">Contact</a></li>
@@ -84,7 +85,7 @@
                             <img src="image/blog/cat-post/cat-post-3.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-details.html"><h5>Social Life</h5></a>
+                                    <a href="blog-single.jsp"><h5>Social Life</h5></a>
                                     <div class="border_line"></div>
                                     <p>Enjoy your social life together</p>
                                 </div>
@@ -96,7 +97,7 @@
                             <img src="image/blog/cat-post/cat-post-2.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-details.html"><h5>Politics</h5></a>
+                                    <a href="blog-single.jsp"><h5>Politics</h5></a>
                                     <div class="border_line"></div>
                                     <p>Be a part of politics</p>
                                 </div>
@@ -108,7 +109,7 @@
                             <img src="image/blog/cat-post/cat-post-1.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-details.html"><h5>Food</h5></a>
+                                    <a href="blog-single.jsp"><h5>Food</h5></a>
                                     <div class="border_line"></div>
                                     <p>Let the food be finished</p>
                                 </div>
@@ -130,10 +131,10 @@
                                <div class="col-md-3">
                                    <div class="blog_info text-right">
                                         <div class="post_tag">
-                                            <a href="#">Food,</a>
-                                            <a href="#">Technology,</a>
-                                            <a href="#">Politics,</a>
-                                            <a href="#">Lifestyle</a>
+                                            <a href="blog-single.jsp">Food,</a>
+                                            <a href="blog-single.jsp">Technology,</a>
+                                            <a href="blog-single.jsp">Politics,</a>
+                                            <a href="blog-single.jsp">Lifestyle</a>
                                         </div>
                                         <ul class="blog_meta list_style">
                                             <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
@@ -149,7 +150,7 @@
                                         <div class="blog_details">
                                             <a href="#"><h2>Astronomy Binoculars A Great Alternative</h2></a>
                                             <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
-                                            <a href="#" class="view_btn button_hover">View More</a>
+                                            <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -177,7 +178,7 @@
                                         <div class="blog_details">
                                             <a href="#"><h2>The Basics Of Buying A Telescope</h2></a>
                                             <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
-                                            <a href="#" class="view_btn button_hover">View More</a>
+                                            <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -205,7 +206,7 @@
                                         <div class="blog_details">
                                             <a href="#"><h2>The Glossary Of Telescopes</h2></a>
                                             <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
-                                            <a href="#" class="view_btn button_hover">View More</a>
+                                            <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -233,7 +234,7 @@
                                         <div class="blog_details">
                                             <a href="#"><h2>The Night Sky</h2></a>
                                             <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
-                                            <a href="#" class="view_btn button_hover">View More</a>
+                                            <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -261,7 +262,7 @@
                                         <div class="blog_details">
                                             <a href="#"><h2>Telescopes 101</h2></a>
                                             <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
-                                            <a href="#" class="view_btn button_hover">View More</a>
+                                            <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -275,11 +276,11 @@
 		                                    </span>
 		                                </a>
 		                            </li>
-		                            <li class="page-item"><a href="#" class="page-link">01</a></li>
-		                            <li class="page-item active"><a href="#" class="page-link">02</a></li>
-		                            <li class="page-item"><a href="#" class="page-link">03</a></li>
-		                            <li class="page-item"><a href="#" class="page-link">04</a></li>
-		                            <li class="page-item"><a href="#" class="page-link">09</a></li>
+		                            <li class="page-item"><a href="blog-single.jsp" class="page-link">01</a></li>
+		                            <li class="page-item active"><a href="blog.jsp" class="page-link">02</a></li>
+		                            <li class="page-item"><a href="blog-single.jsp" class="page-link">03</a></li>
+		                            <li class="page-item"><a href="blog.jsp" class="page-link">04</a></li>
+		                            <li class="page-item"><a href="blog-single.jsp" class="page-link">09</a></li>
 		                            <li class="page-item">
 		                                <a href="#" class="page-link" aria-label="Next">
 		                                    <span aria-hidden="true">
@@ -309,8 +310,8 @@
                                 <div class="social_icon">
                                     <a href="#"><i class="fa fa-facebook"></i></a>
                                     <a href="#"><i class="fa fa-twitter"></i></a>
-                                    <a href="#"><i class="fa fa-github"></i></a>
-                                    <a href="#"><i class="fa fa-behance"></i></a>
+                                    
+                               
                                 </div>
                                 <p>Boot camps have its supporters andit sdetractors. Some people do not understand why you should have to spend money on boot camp when you can get. Boot camps have itssuppor ters andits detractors.</p>
                                 <div class="br"></div>
@@ -448,8 +449,8 @@
                 <div class="row">
                     <div class="col-lg-3  col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">About Agency</h6>
-                            <p>The world has become so fast paced that people don’t want to stand by reading a page of information, they would much rather look at a presentation and understand the message. It has come to a point </p>
+                            <h6 class="footer_title">About Resort</h6>
+                            <p>Ocean View Resort is a luxury beachside retreat in Galle, offering elegant accommodation, world-class facilities, and warm hospitality for a truly relaxing and memorable coastal experience.</p>
                         </div>
                     </div>
                     <div class="col-lg-3 col-md-6 col-sm-6">
@@ -477,8 +478,8 @@
                     </div>							
                     <div class="col-lg-3 col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">Newsletter</h6>
-                            <p>For business professionals caught between high OEM price and mediocre print and graphic output, </p>		
+                            <h6 class="footer_title">Subscribe us </h6>
+                            <p> For more details subscribe us  </p>	
                             <div id="mc_embed_signup">
                                 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get" class="subscribe_form relative">
                                     <div class="input-group d-flex flex-row">
@@ -509,7 +510,7 @@
                 <div class="border_line"></div>
                 <div class="row footer-bottom d-flex justify-content-between align-items-center">
                     <p class="col-lg-8 col-sm-12 footer-text m-0">
-<script>document.write(new Date().getFullYear());</script> All rights reserved <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="" target="_blank"></a>
+<script>document.write(new Date().getFullYear());</script> All rights reserved
 </p>
                     <div class="col-lg-4 col-sm-12 footer-social">
                         <a href="#"><i class="fa fa-facebook"></i></a>

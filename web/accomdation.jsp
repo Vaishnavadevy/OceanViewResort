@@ -42,12 +42,13 @@
                             <li class="nav-item active"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
                             <li class="nav-item submenu dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item"><a class="nav-link" href="blog.jsp">Blog</a></li>
                                     <li class="nav-item"><a class="nav-link" href="blog-single.jsp">Blog Details</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
                                 </ul>
                             </li> 
                             <li class="nav-item"><a class="nav-link" href="contact.jsp">Contact</a></li>
@@ -79,8 +80,8 @@
         <section class="accomodation_area section_gap">
             <div class="container">
                 <div class="section_title text-center">
-                    <h2 class="title_color">Special Accomdation</h2>
-                    <p>We all live in an age that belongs to the young at heart. Life that is becoming extremely fast,</p>
+                    <h2 class="title_color">Resort Accomodation</h2>
+                    <p>We all live in an age that belongs to the young at heart. Life that is becoming extremely fast, </p>
                 </div>
                 <div class="row mb_30">
                     <div class="col-lg-3 col-sm-6">
@@ -100,7 +101,7 @@
                                 <a href="#" class="btn theme_btn button_hover">Book Now</a>
                             </div>
                             <a href="#"><h4 class="sec_h4">Single Deluxe Room</h4></a>
-                            <h5>$200<small>/night</small></h5>
+                            <h5>$150<small>/night</small></h5>
                         </div>
                     </div>
                     <div class="col-lg-3 col-sm-6">
@@ -110,7 +111,7 @@
                                 <a href="#" class="btn theme_btn button_hover">Book Now</a>
                             </div>
                             <a href="#"><h4 class="sec_h4">Honeymoon Suit</h4></a>
-                            <h5>$750<small>/night</small></h5>
+                            <h5>$550<small>/night</small></h5>
                         </div>
                     </div>
                     <div class="col-lg-3 col-sm-6">
@@ -162,30 +163,31 @@
                                         <div class="input-group">
                                             <select class="wide">
                                                 <option data-display="Adult">Adult</option>
-                                                <option value="1">Old</option>
-                                                <option value="2">Younger</option>
-                                                <option value="3">Potato</option>
-                                            </select>
-                                        </div>
-                                        <div class="input-group">
-                                            <select class="wide">
-                                                <option data-display="Child">Child</option>
-                                                <option value="1">Child</option>
-                                                <option value="2">Baby</option>
-                                                <option value="3">Child</option>
-                                            </select>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">above</option>
+                                                </select>
+                                            </div>
+                                            <div class="input-group">
+                                                <select class="wide">
+                                                    <option data-display="Child">Child</option>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">above</option>
+                                                </select>
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
-                                <div class="col-md-4">
-                                    <div class="book_tabel_item">
-                                        <div class="input-group">
-                                            <select class="wide">
-                                                <option data-display="Child">Number of Rooms</option>
-                                                <option value="1">Room 01</option>
-                                                <option value="2">Room 02</option>
-                                                <option value="3">Room 03</option>
-                                            </select>
+                                    <div class="col-md-4">
+                                        <div class="book_tabel_item">
+                                            <div class="input-group">
+                                                <select class="wide">
+                                                    <option data-display="Child">Number of Rooms</option>
+                                                    <option value="1">Double Deluxe</option>
+                                                    <option value="2">Single Deluxe</option>
+                                                    <option value="3">Honeymoon Suit</option>
+                                                    <option value="3">Economy Double</option>
+                                                </select>
                                         </div>
                                         <a class="book_now_btn button_hover" href="#">Book Now</a>
                                     </div>
@@ -295,8 +297,8 @@
                 <div class="row">
                     <div class="col-lg-3  col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">About Agency</h6>
-                            <p>The world has become so fast paced that people don’t want to stand by reading a page of information, they would much rather look at a presentation and understand the message. It has come to a point </p>
+                            <h6 class="footer_title">About Resort</h6>
+                            <p align="justify">Ocean View Resort is a luxury beachside retreat in Galle, offering elegant accommodation, world-class facilities, and warm hospitality for a truly relaxing and memorable coastal experience.</p>
                         </div>
                     </div>
                     <div class="col-lg-3 col-md-6 col-sm-6">
@@ -324,8 +326,8 @@
                     </div>							
                     <div class="col-lg-3 col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">Newsletter</h6>
-                            <p>For business professionals caught between high OEM price and mediocre print and graphic output, </p>		
+                            <h6 class="footer_title">Subscribe us </h6>
+                            <p> For more details subscribe us  </p>		
                             <div id="mc_embed_signup">
                                 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get" class="subscribe_form relative">
                                     <div class="input-group d-flex flex-row">

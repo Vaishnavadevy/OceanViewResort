@@ -42,12 +42,13 @@
                             <li class="nav-item active"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
                             <li class="nav-item submenu dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item"><a class="nav-link" href="blog.jsp">Blog</a></li>
                                     <li class="nav-item"><a class="nav-link" href="blog-single.jsp">Blog Details</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="gallery.jsp">Gallery</a></li>
                                 </ul>
                             </li> 
                             <li class="nav-item"><a class="nav-link" href="contact.jsp">Contact</a></li>
@@ -99,8 +100,8 @@
                             </div>
                             <div class="info_item">
                                 <i class="lnr lnr-phone-handset"></i>
-                                <h6><a href="#">077 9865 562</a></h6>
-                                <p>Mon to Fri 9am to 6 pm</p>
+                                <h6><a href="#">021 222 5852</a></h6>
+                                <p>24/7</p>
                             </div>
                             <div class="info_item">
                                 <i class="lnr lnr-envelope"></i>
@@ -143,8 +144,8 @@
                 <div class="row">
                     <div class="col-lg-3  col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">About Agency</h6>
-                            <p>The world has become so fast paced that people don’t want to stand by reading a page of information, they would much rather look at a presentation and understand the message. It has come to a point </p>
+                             <h6 class="footer_title">About Resort</h6>
+                            <p align="justify">Ocean View Resort is a luxury beachside retreat in Galle, offering elegant accommodation, world-class facilities, and warm hospitality for a truly relaxing and memorable coastal experience.</p>
                         </div>
                     </div>
                     <div class="col-lg-3 col-md-6 col-sm-6">
@@ -172,8 +173,8 @@
                     </div>							
                     <div class="col-lg-3 col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h6 class="footer_title">Newsletter</h6>
-                            <p>For business professionals caught between high OEM price and mediocre print and graphic output, </p>		
+                            <h6 class="footer_title">Subscribe us </h6>
+                            <p> For more details subscribe us  </p>	
                             <div id="mc_embed_signup">
                                 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get" class="subscribe_form relative">
                                     <div class="input-group d-flex flex-row">
@@ -204,7 +205,7 @@
                 <div class="border_line"></div>
                 <div class="row footer-bottom d-flex justify-content-between align-items-center">
                     <p class="col-lg-8 col-sm-12 footer-text m-0">
-<script>document.write(new Date().getFullYear());</script> All rights reserved  <a href="" target="_blank"></a>
+<script>document.write(new Date().getFullYear());</script> All rights reserved
 </p>
                     <div class="col-lg-4 col-sm-12 footer-social">
                         <a href="#"><i class="fa fa-facebook"></i></a>
