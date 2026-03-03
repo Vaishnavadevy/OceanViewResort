@@ -52,7 +52,7 @@
 
 <h2>Reserve Your Room (Max 3 Days)</h2>
 
-<form action="../BookingServlet" method="post">
+<form action="BookingServlet" method="post">
 
     <input type="hidden" name="userId" value="<%= user.getId() %>">
     <input type="hidden" name="guestName" value="<%= user.getUsername() %>">

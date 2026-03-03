@@ -42,7 +42,7 @@
                             <li class="nav-item active"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
+                           
                             <li class="nav-item submenu dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>
                                 <ul class="dropdown-menu">
@@ -291,6 +291,124 @@
             </div>
         </section>
         <!--================ Accomodation Area  =================-->
+        
+        <!--Faq section-->     
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f7fa;
+}
+
+.faq-container{
+    width:80%;
+    margin:60px auto;
+}
+
+.faq-title{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+    color:#0f3057;
+}
+
+.faq-item{
+    background:#ffffff;
+    margin-bottom:15px;
+    border-radius:8px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.faq-question{
+    padding:18px;
+    cursor:pointer;
+    font-weight:bold;
+    background:#008891;
+    color:white;
+    position:relative;
+}
+
+.faq-question::after{
+    content:"+";
+    position:absolute;
+    right:20px;
+    font-size:20px;
+}
+
+.faq-item.active .faq-question::after{
+    content:"−";
+}
+
+.faq-answer{
+    padding:18px;
+    display:none;
+    background:#f9f9f9;
+    color:#333;
+}
+
+.faq-item.active .faq-answer{
+    display:block;
+}
+</style>
+</head>
+
+<body>
+
+<div class="faq-container">
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <div class="faq-question">How can I book a room?</div>
+        <div class="faq-answer">
+            Select arrival and departure dates, choose your room type and click "Book Now".
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Can I cancel my reservation?</div>
+        <div class="faq-answer">
+            Yes. Login to your account, go to My Reservations and click Cancel.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">What payment methods are accepted?</div>
+        <div class="faq-answer">
+            We accept Cash, Credit/Debit Cards and Online Payments.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">Is early check-in available?</div>
+        <div class="faq-answer">
+            Early check-in depends on room availability. Please contact reception in advance.
+        </div>
+    </div>
+
+</div>
+
+<script>
+const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+    item.addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+</script>
+
+<!--End FAQ Section-->
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         <!--================ start footer Area  =================-->	
         <footer class="footer-area section_gap">
             <div class="container">

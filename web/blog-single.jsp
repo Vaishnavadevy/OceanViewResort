@@ -42,7 +42,7 @@
                             <li class="nav-item active"><a class="nav-link" href="index.jsp">Home</a></li> 
                             <li class="nav-item"><a class="nav-link" href="about.jsp">About us</a></li>
                             <li class="nav-item"><a class="nav-link" href="accomdation.jsp">Accomdation</a></li>
-                            <li class="nav-item"><a class="nav-link" href="booking.jsp">Booking Us</a></li>
+                            
                            
                             <li class="nav-item submenu dropdown">
                                 <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Blog</a>

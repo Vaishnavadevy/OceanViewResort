@@ -11,6 +11,8 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
+
+
 public class RoomDAO {
 
     // Admin Dashboard: total rooms
@@ -37,6 +39,9 @@ public class RoomDAO {
         return sb.toString();
     }
 }
+
+
+
 
 /* package com.oceanview.dao;
 
