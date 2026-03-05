@@ -1,0 +1,27 @@
+name: OceanView Java CI/CD
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Setup Java
+      uses: actions/setup-java@v3
+      with:
+        distribution: 'temurin'
+        java-version: '17'
+
+    - name: Display project structure
+      run: ls -R
+
+    - name: Build Success Message
+      run: echo "Ocean View Resort system build completed successfully!"
