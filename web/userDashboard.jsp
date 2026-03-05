@@ -106,7 +106,7 @@ window.onload = updateClock;
 <div class="sidebar">
     <h4>🌊 Ocean View</h4>
     <a href="userDashboard.jsp" class="active">🏠 Dashboard</a>
-    <a href="booking.jsp">🛏 Book Room</a>
+    <a href="bookRoom.jsp">🛏 Book Room</a>
     <a href="myReservations.jsp">📅 My Reservations</a>
     <a href="paymentHistory.jsp">💳 Payment History</a>
     <a href="profile.jsp">👤 Profile</a>

@@ -55,6 +55,7 @@ function confirmDelete(id){
     <a href="#">🛎 Check-in Guest</a>
     <a href="#">🚪 Check-out Guest</a>
     <a href="#">🛏 Room Availability</a>
+     <a href="help.jsp">🛏 Help</a>
     <a href="logout.jsp">🚪 Logout</a>
 </div>
 

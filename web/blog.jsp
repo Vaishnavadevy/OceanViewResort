@@ -68,9 +68,9 @@
             <div class="overlay bg-parallax" data-stellar-ratio="0.9" data-stellar-vertical-offset="0" data-background=""></div>
             <div class="container">
                 <div class="banner_content text-center">
-                    <h4>Dude You’re Getting <br />a Telescope</h4>
-                    <p>There is a moment in the life of any aspiring astronomer that it is time to buy that first</p>
-                    <a href="#" class="btn white_btn button_hover">View More</a>
+                    <h4>Experience Luxury by  <br />the Sea</h4>
+                    <p>Ocean View Resort offers a perfect blend of luxury, comfort, and breathtaking ocean views. Guests can relax in beautifully designed rooms, enjoy modern facilities, and experience warm hospitality in a peaceful coastal environment.</p>
+                    <a href="blog-single.jsp" class="btn white_btn button_hover">View More</a>
                 </div>
             </div>
         </section>
@@ -85,9 +85,9 @@
                             <img src="image/blog/cat-post/cat-post-3.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-single.jsp"><h5>Social Life</h5></a>
+                                    <a href="blog-single.jsp"><h5>Beach Activities</h5></a>
                                     <div class="border_line"></div>
-                                    <p>Enjoy your social life together</p>
+                                    <p>Enjoy exciting beach activities and relaxing ocean views.</p>
                                 </div>
                             </div>
                         </div>
@@ -97,9 +97,9 @@
                             <img src="image/blog/cat-post/cat-post-2.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-single.jsp"><h5>Politics</h5></a>
+                                    <a href="blog-single.jsp"><h5>Luxury Stay</h5></a>
                                     <div class="border_line"></div>
-                                    <p>Be a part of politics</p>
+                                    <p>Experience elegant rooms and peaceful coastal comfort.</p>
                                 </div>
                             </div>
                         </div>
@@ -109,9 +109,9 @@
                             <img src="image/blog/cat-post/cat-post-1.jpg" alt="post">
                             <div class="categories_details">
                                 <div class="categories_text">
-                                    <a href="blog-single.jsp"><h5>Food</h5></a>
+                                    <a href="blog-single.jsp"><h5>Resort Dining</h5></a>
                                     <div class="border_line"></div>
-                                    <p>Let the food be finished</p>
+                                   <p>Taste delicious seafood and authentic Sri Lankan cuisine.</p>
                                 </div>
                             </div>
                         </div>
@@ -148,8 +148,8 @@
                                     <div class="blog_post">
                                         <img src="image/blog/main-blog/m-blog-1.jpg" alt="">
                                         <div class="blog_details">
-                                            <a href="#"><h2>Astronomy Binoculars A Great Alternative</h2></a>
-                                            <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
+                                            <a href="#"><h2>Relax and Rejuvenate at Ocean View Resort</h2></a>
+                                          <p>Ocean View Resort offers a peaceful escape along the beautiful beaches of Galle. Guests can relax in luxurious rooms, enjoy ocean views, and experience world-class hospitality designed to create unforgettable holiday memories.</p>
                                             <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
@@ -166,7 +166,7 @@
                                         </div>
                                         <ul class="blog_meta list_style">
                                             <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
-                                            <li><a href="#">12 Dec, 2017<i class="lnr lnr-calendar-full"></i></a></li>
+                                            <li><a href="#">12 Dec, 2025<i class="lnr lnr-calendar-full"></i></a></li>
                                             <li><a href="#">1.2M Views<i class="lnr lnr-eye"></i></a></li>
                                             <li><a href="#">06 Comments<i class="lnr lnr-bubble"></i></a></li>
                                         </ul>
@@ -176,8 +176,8 @@
                                     <div class="blog_post">
                                         <img src="image/blog/main-blog/m-blog-2.jpg" alt="">
                                         <div class="blog_details">
-                                            <a href="#"><h2>The Basics Of Buying A Telescope</h2></a>
-                                            <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
+                                            <a href="#"><h2>Luxury Rooms Designed for Your Comfort</h2></a>
+                                            <p>Each room at Ocean View Resort is designed with modern amenities, stylish interiors, and beautiful ocean views to ensure maximum comfort and relaxation for every guest.</p>
                                             <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
@@ -194,7 +194,7 @@
                                         </div>
                                         <ul class="blog_meta list_style">
                                             <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
-                                            <li><a href="#">12 Dec, 2017<i class="lnr lnr-calendar-full"></i></a></li>
+                                            <li><a href="#">25 Dec, 2025<i class="lnr lnr-calendar-full"></i></a></li>
                                             <li><a href="#">1.2M Views<i class="lnr lnr-eye"></i></a></li>
                                             <li><a href="#">06 Comments<i class="lnr lnr-bubble"></i></a></li>
                                         </ul>
@@ -204,8 +204,8 @@
                                     <div class="blog_post">
                                         <img src="image/blog/main-blog/m-blog-3.jpg" alt="">
                                         <div class="blog_details">
-                                            <a href="#"><h2>The Glossary Of Telescopes</h2></a>
-                                            <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
+                                            <a href="#"><h2>Experience Delicious Dining by the Sea</h2></a>
+                                            <p>Our resort restaurant offers a variety of international and Sri Lankan dishes prepared by experienced chefs. Guests can enjoy fresh seafood and refreshing drinks while overlooking the stunning ocean.</p>
                                             <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
@@ -222,7 +222,7 @@
                                         </div>
                                         <ul class="blog_meta list_style">
                                             <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
-                                            <li><a href="#">12 Dec, 2017<i class="lnr lnr-calendar-full"></i></a></li>
+                                            <li><a href="#">30 Dec, 2025<i class="lnr lnr-calendar-full"></i></a></li>
                                             <li><a href="#">1.2M Views<i class="lnr lnr-eye"></i></a></li>
                                             <li><a href="#">06 Comments<i class="lnr lnr-bubble"></i></a></li>
                                         </ul>
@@ -232,8 +232,8 @@
                                     <div class="blog_post">
                                         <img src="image/blog/main-blog/m-blog-4.jpg" alt="">
                                         <div class="blog_details">
-                                            <a href="#"><h2>The Night Sky</h2></a>
-                                            <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
+                                            <a href="#"><h2>Exciting Facilities for Every Guest</h2></a>
+                                            <p>Ocean View Resort provides premium facilities including a swimming pool, gym, sports club, spa services, and relaxing beachside lounges to ensure guests enjoy a perfect holiday experience.</p>
                                             <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
@@ -250,7 +250,7 @@
                                         </div>
                                         <ul class="blog_meta list_style">
                                             <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
-                                            <li><a href="#">12 Dec, 2017<i class="lnr lnr-calendar-full"></i></a></li>
+                                            <li><a href="#">06 jan, 2026<i class="lnr lnr-calendar-full"></i></a></li>
                                             <li><a href="#">1.2M Views<i class="lnr lnr-eye"></i></a></li>
                                             <li><a href="#">06 Comments<i class="lnr lnr-bubble"></i></a></li>
                                         </ul>
@@ -260,8 +260,8 @@
                                     <div class="blog_post">
                                         <img src="image/blog/main-blog/m-blog-5.jpg" alt="">
                                         <div class="blog_details">
-                                            <a href="#"><h2>Telescopes 101</h2></a>
-                                            <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.</p>
+                                            <a href="#"><h2>Explore the Beauty of Galle</h2></a>
+                                            <p>Guests staying at Ocean View Resort can explore nearby attractions such as Galle Fort, beautiful beaches, and cultural landmarks that showcase the rich history and natural beauty of southern Sri Lanka.</p>
                                             <a href="blog-single.jsp" class="view_btn button_hover">View More</a>
                                         </div>
                                     </div>
@@ -305,15 +305,15 @@
                             </aside>
                             <aside class="single_sidebar_widget author_widget">
                                 <img class="author_img rounded-circle" src="image/blog/author.png" alt="">
-                                <h4>Charlie Barber</h4>
-                                <p>Senior blog writer</p>
+                                <h4>Ocean View Resort Team</h4>
+                                <p>Hospitality & Travel Experts</p>
                                 <div class="social_icon">
                                     <a href="#"><i class="fa fa-facebook"></i></a>
                                     <a href="#"><i class="fa fa-twitter"></i></a>
                                     
                                
                                 </div>
-                                <p>Boot camps have its supporters andit sdetractors. Some people do not understand why you should have to spend money on boot camp when you can get. Boot camps have itssuppor ters andits detractors.</p>
+                                <p>Our team shares updates, travel stories, and helpful information about Ocean View Resort to help guests discover the best experiences during their stay.</p>
                                 <div class="br"></div>
                             </aside>
                             <aside class="single_sidebar_widget popular_post_widget">
@@ -321,28 +321,28 @@
                                 <div class="media post_item">
                                     <img src="image/blog/post1.jpg" alt="post">
                                     <div class="media-body">
-                                        <a href="blog-details.html"><h3>Space The Final Frontier</h3></a>
+                                        <a href="blog-details.html"><h3>Top Beach Activities in Galle</h3></a>
                                         <p>02 Hours ago</p>
                                     </div>
                                 </div>
                                 <div class="media post_item">
                                     <img src="image/blog/post2.jpg" alt="post">
                                     <div class="media-body">
-                                        <a href="blog-details.html"><h3>The Amazing Hubble</h3></a>
+                                        <a href="blog-details.html"><h3>Luxury Dining Experience</h3></a>
                                         <p>02 Hours ago</p>
                                     </div>
                                 </div>
                                 <div class="media post_item">
                                     <img src="image/blog/post3.jpg" alt="post">
                                     <div class="media-body">
-                                        <a href="blog-details.html"><h3>Astronomy Or Astrology</h3></a>
+                                        <a href="blog-details.html"><h3>Best Sunset Views at Our Resort</h3></a>
                                         <p>03 Hours ago</p>
                                     </div>
                                 </div>
                                 <div class="media post_item">
                                     <img src="image/blog/post4.jpg" alt="post">
                                     <div class="media-body">
-                                        <a href="blog-details.html"><h3>Asteroids telescope</h3></a>
+                                        <a href="blog-details.html"><h3>Relaxing Spa and Wellness</h3></a>
                                         <p>01 Hours ago</p>
                                     </div>
                                 </div>
@@ -387,7 +387,7 @@
                                     </li>
                                     <li>
                                         <a href="#" class="d-flex justify-content-between">
-                                            <p>Architecture</p>
+                                            <p>Sri Lanka</p>
                                             <p>09</p>
                                         </a>
                                     </li>

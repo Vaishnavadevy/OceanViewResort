@@ -67,7 +67,7 @@ th { background:#1e272e; color:white; }
     <td><%= p.getId() %></td>
     <td><%= p.getReservationId() %></td>
     <td>$ <%= p.getAmount() %></td>
-    <td><%= p.getPaymentDate()!=null ? sdf.format(p.getPaymentDate()) : "-" %></td>
+    <td><%= p.getPaymentDate() %></td>
     <td><%= p.getPaymentMethod() %></td>
 </tr>
 <% } %>

@@ -2,7 +2,7 @@ package com.oceanview.dao;
 
 import com.oceanview.model.User;
 import com.oceanview.util.DBConnection;
-
+import java.util.List; 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -41,7 +41,7 @@ public class UserDAO {
     User user = null;
 
     try {
-        Connection con = DBConnection.getInstance();
+        Connection con = DBConnection.getConnection();
 
         String sql = "SELECT * FROM users WHERE email=? AND password=?";
 

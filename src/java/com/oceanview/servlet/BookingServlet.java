@@ -24,7 +24,7 @@ public class BookingServlet extends HttpServlet {
         int userId = ((com.oceanview.model.User)session.getAttribute("user")).getId();
 
         try {
-            Connection con = DBConnection.getInstance();
+            Connection con = DBConnection.getConnection();
 
             // Insert reservation
             String sql = "INSERT INTO reservations(user_id, room_id, check_in, check_out, status) VALUES (?,?,?,?,?)";

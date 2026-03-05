@@ -20,9 +20,9 @@ if(user == null){
         .sidebar { width: 220px; background: #1e272e; position: fixed; height: 100%; padding-top:20px; }
         .sidebar a { display:block; color:white; padding:12px; text-decoration:none; font-size:15px; }
         .sidebar a:hover { background:#485460; }
-        .content { margin-left:240px; padding:20px; }
-        .profile-card { background:white; padding:30px; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); text-align:center; max-width:400px; margin:auto; }
-        .profile-card img { width:120px; height:120px; border-radius:50%; margin-bottom:15px; }
+        .content { margin-left:250px; padding:20px; }
+        .profile-card { background:white; padding:100px; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); text-align:center; max-width:400px; margin:auto; }
+        .profile-card img { width:200px; height:200px; border-radius:50%; margin-bottom:15px; }
         .profile-card h2 { margin:5px 0; }
         .profile-card p { margin:5px 0; color:#555; }
     </style>
@@ -44,17 +44,20 @@ if(user == null){
     <h2>My Profile</h2>
     <hr>
     <div class="profile-card">
-        <img src="../images/default-profile.png" alt="Profile Picture">
+        <img src="../image/gallery/06.jpg" alt="Profile Picture">
         <h2><%= user.getUsername() %></h2>
-        <p><strong>Email:</strong> <%= user.getEmail() %></p>
         
-        <div class="qr">
-        <h4>Your QR Code</h4>
-        <img src="QRCodeServlet" width="150" height="150">
+        
+       
     </div>
-        
+         <div class="qr">
+        <h4>Your QR Code</h4>
+        <img src="QRCodeServlet" width="250" height="250">
     </div>
 </div>
+</div>
+
+
 
 </body>
 </html>

@@ -75,7 +75,8 @@ DateTimeFormatter timeFormatter = DateTimeFormatter.ofPattern("HH:mm:ss");
         <div class="datetime">
             <p><strong>Today:</strong> <%= today %></p>
         </div>
-        <form action="bookRoomServlet" method="post">
+        <form action="BookingServlet" method="post">
+            
             <label for="roomType">Room Type:</label>
             <select name="roomType" id="roomType">
                 <option value="Single">Single</option>

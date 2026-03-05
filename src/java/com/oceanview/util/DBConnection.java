@@ -1,4 +1,57 @@
+
 package com.oceanview.util;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBConnection {
+
+    private static Connection connection;
+
+    private DBConnection(){}
+
+    public static Connection getConnection(){
+
+        try{
+
+            if(connection == null || connection.isClosed()){
+
+                Class.forName("com.mysql.cj.jdbc.Driver");
+
+                String url = "jdbc:mysql://localhost:3306/oceanview_resort?useSSL=false&serverTimezone=UTC";
+                String username = "root";
+                String password = "";
+
+                connection = DriverManager.getConnection(url, username, password);
+            }
+
+        }catch(Exception e){
+            e.printStackTrace();
+        }
+
+        return connection;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*package com.oceanview.util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -35,4 +88,6 @@ public class DBConnection {
 
         return connection;
     }
-}
+}*/
+
+

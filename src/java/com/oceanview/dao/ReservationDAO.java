@@ -64,8 +64,8 @@ public class ReservationDAO {
             ps.setString(3, address);
             ps.setString(4, contact);
             ps.setString(5, roomType);
-            //ps.setDate(6, Date.valueOf(checkin));
-            //ps.setDate(7, Date.valueOf(checkout));
+            ps.setDate(6, java.sql.Date.valueOf(checkin));
+            ps.setDate(7, java.sql.Date.valueOf(checkout));
             ps.setDouble(8, totalBill);
 
             ps.executeUpdate();

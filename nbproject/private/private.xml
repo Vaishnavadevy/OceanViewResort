@@ -3,13 +3,9 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/src/java/com/oceanview/controller/LoginServlet.java</file>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/web/adminDashboard.jsp</file>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/src/java/com/oceanview/dao/ReservationDAO.java</file>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/src/java/com/oceanview/dao/UserDAO.java</file>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/src/java/com/oceanview/dao/PaymentDAO.java</file>
             <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/web/userDashboard.jsp</file>
-            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/src/java/com/oceanview/model/Reservation.java</file>
+            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/web/adminDashboard.jsp</file>
+            <file>file:/C:/Users/LKProfessionals/Documents/NetBeansProjects/New%20folder/OceanViewResort/web/receptionistDashboard.jsp</file>
         </group>
     </open-files>
 </project-private>

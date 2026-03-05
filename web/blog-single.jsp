@@ -93,16 +93,16 @@
                             <div class="col-lg-3  col-md-3">
                                 <div class="blog_info text-right">
                                     <div class="post_tag">
-                                        <a href="#">Food,</a>
-                                        <a href="#">Technology,</a>
-                                        <a href="#">Politics,</a>
-                                        <a href="#">Lifestyle</a>
+                                        <a href="#">Resort Life,</a>
+                                           <a href="#">Beach Activities,</a>
+                                              <a href="#">Luxury Rooms,</a>
+                                                <a href="#">Travel</a>
                                     </div>
                                     <ul class="blog_meta list_style">
-                                        <li><a href="#">Mark wiens<i class="lnr lnr-user"></i></a></li>
-                                        <li><a href="#">12 Dec, 2017<i class="lnr lnr-calendar-full"></i></a></li>
-                                        <li><a href="#">1.2M Views<i class="lnr lnr-eye"></i></a></li>
-                                        <li><a href="#">06 Comments<i class="lnr lnr-bubble"></i></a></li>
+                                       <li><a href="#">Ocean View Resort<i class="lnr lnr-user"></i></a></li>
+                                        <li><a href="#">05 March, 2026<i class="lnr lnr-calendar-full"></i></a></li>
+                                        <li><a href="#">850 Views<i class="lnr lnr-eye"></i></a></li>
+                                         <li><a href="#">05 Comments<i class="lnr lnr-bubble"></i></a></li>
                                     </ul>
                                     <ul class="social-links">
                                         <li><a href="#"><i class="fa fa-facebook"></i></a></li>
@@ -113,21 +113,21 @@
                                 </div>
                             </div>
                             <div class="col-lg-9 col-md-9 blog_details">
-                                <h2>Astronomy Binoculars A Great Alternative</h2>
+                                <h2>Experience Luxury and Relaxation at Ocean View Resort</h2>
                                 <p class="excert">
-                                    MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction.
-                                </p>
+Ocean View Resort offers a relaxing and luxurious stay along the beautiful coastline of Galle. Guests can enjoy comfortable rooms, breathtaking ocean views, and warm hospitality designed to create unforgettable vacation experiences.
+</p>
                                 <p>
-                                    Boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has the willpower to actually sit through a self-imposed
-                                </p>
-                                <p>
-                                    Boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training. who has the willpower to actually sit through a self-imposed
-                                </p>
+Our resort provides a peaceful environment where guests can escape from busy city life. Whether you want to relax by the swimming pool, enjoy delicious seafood, or walk along the sandy beach, Ocean View Resort offers the perfect holiday destination.
+</p>
+                               <p>
+With modern facilities, friendly staff, and beautiful surroundings, Ocean View Resort ensures that every guest enjoys comfort and convenience throughout their stay. It is the perfect place for families, couples, and travelers looking for a memorable coastal getaway.
+</p>
                             </div>
                             <div class="col-lg-12">
                                 <div class="quotes">
-                                    MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower to actually sit through a self-imposed MCSE training.										
-                                </div>
+Ocean View Resort is designed to provide guests with the perfect combination of relaxation, luxury, and natural beauty. Our goal is to make every stay enjoyable and unforgettable.
+</div>
                                 <div class="row">
                                     <div class="col-6">
                                         <img class="img-fluid" src="image/blog/post-img1.jpg" alt="">
@@ -137,11 +137,12 @@
                                     </div>	
                                     <div class="col-lg-12 mt-25">
                                         <p>
-                                            MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower.
-                                        </p>
-                                        <p>
-                                            MCSE boot camps have its supporters and its detractors. Some people do not understand why you should have to spend money on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price. However, who has the willpower.
-                                        </p>											
+Guests staying at Ocean View Resort can enjoy a variety of facilities including a swimming pool, gym, sports club, restaurant, and beachside relaxation areas designed for comfort and entertainment.
+</p>
+
+<p>
+Located close to famous attractions such as Galle Fort and beautiful southern beaches, our resort allows visitors to explore the rich culture and natural beauty of Sri Lanka.
+</p>										
                                     </div>									
                                 </div>
                             </div>
@@ -157,13 +158,13 @@
                                     </div>
                                     <div class="detials">
                                         <p>Prev Post</p>
-                                        <a href="#"><h4>Space The Final Frontier</h4></a>
+                                        <a href="#"><h4>Top Beach Activities at Ocean View Resort</h4></a>
                                     </div>
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-12 nav-right flex-row d-flex justify-content-end align-items-center">
                                     <div class="detials">
                                         <p>Next Post</p>
-                                        <a href="#"><h4>Telescopes 101</h4></a>
+                                        <a href="#"><h4>Luxury Rooms Designed for Your Comfort</h4></a>
                                     </div>
                                     <div class="arrow">
                                         <a href="#"><span class="lnr text-white lnr-arrow-right"></span></a>
@@ -186,7 +187,7 @@
                                             <h5><a href="#">Emilly Blunt</a></h5>
                                             <p class="date">December 4, 2017 at 3:12 pm </p>
                                             <p class="comment">
-                                                Never say goodbye till the end comes!
+                                                Our stay at Ocean View Resort was amazing. The beach view and hospitality were truly wonderful!
                                             </p>
                                         </div>
                                     </div>
@@ -205,7 +206,9 @@
                                             <h5><a href="#">Elsie Cunningham</a></h5>
                                             <p class="date">December 4, 2017 at 3:12 pm </p>
                                             <p class="comment">
-                                                Never say goodbye till the end comes!
+                                               <p>
+Our team shares travel stories, resort updates, and helpful information to help guests discover the best experiences at Ocean View Resort.
+</p>
                                             </p>
                                         </div>
                                     </div>
