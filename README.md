@@ -72,13 +72,12 @@ Database
 The system uses a MySQL database named:
 oceanview_resort
 
-
 Main tables include:
 - users
 - reservations
 - payments
 - rooms
-
+- system_settings 
 Version Control
 
 This project uses Git version control for tracking development progress.
@@ -88,7 +87,7 @@ Version control techniques used:
 - Branch creation
 - Commit tracking
 - Branch merging
-- 
+
 Deployment
 
 The latest version of the project is available in the GitHub repository.
